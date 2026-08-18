@@ -8,12 +8,12 @@
 
 ### 🌱 About Me
 - 🎓 Final year B.Tech, Computer Science & Engineering
-- 💻 Aspiring Software Developer — strong in Data Structures & Algorithms
+- 💻 Aspiring Software Developer —finding logics in Data Structures & Algorithms
 - 🧶 Crochetprenur — running my own handmade crochet business
 - 🚀 Always learning, building & growing
 
 ### 🛠️ Skills & Interests
-`Data Structures & Algorithms` `Problem Solving` `[Add languages you know — e.g. C++, Java, Python]`
+problem solving BY USING PYTHON,web development [html,css, javascripT]
 
 ### 🏆 Hackathon
 Participating in the **ByteXL National Hackathon** with Team **Latent Space**, building an AI-powered customer intelligence solution.
